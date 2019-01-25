@@ -9,7 +9,7 @@ You can spend Koins in the **"Market"**, buying **"Towers"** and other attribute
 
 _A Tower_
 
-Once you level up your character enough, you are able to solve harder Missions. These are colored in yellow, orange or red - the hardest difficulty. If you choose to solve Missions of harder difficulty too early, you will receive lower rewards! Solve easier Missions first to progress faster. Find them on the map by placing Towers near cities or popular places.
+Once you level up your character enough, you are able to solve harder Missions. These are colored in yellow, orange or red - the hardest difficulty. If you choose to solve Missions of harder difficulty too early, you will receive lower rewards! Solve easier Missions first to progress faster. Find them on the map by placing Towers near cities or popular places. They are colored in green.
 
 Increase your Vision and Tower Range attributes to buff the radius of your character and your Towers.
 
