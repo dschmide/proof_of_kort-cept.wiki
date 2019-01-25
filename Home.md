@@ -1,1 +1,15 @@
-Welcome to the proof of kort-cept wiki!
+## Welcome to the Proof of Kort-cept wiki!
+
+In this wiki a few details about the web app are detailed:
+
+The Proof of Kort-cept web app allows you to contribute to the OSM database by solving Missions. You can solve Missions in your current vicinity immediately by clicking them on the map and entering your answer. Doing this is rewarded with Koins, an in-game currency, and Experience.
+
+You can spend Koins in the "Market", buying Towers and other attribute boosts. You can place Towers on the map to gain access to Missions that are not in your immediate vicinity. 
+
+Once you level up your character, you are able to solve harder Missions. These are colored in yellow, orange or red - the hardest difficulty. If you choose to solve Missions of harder difficulty too early, you will receive lower rewards! Solve easier Missions first to progress faster. Find them on the Map by placing Towers near cities or popular places.
+
+Increase your Vision and Tower Range attributes to buff the radius of your character and your Towers.
+
+Once you gained enough Experience, try solving the hardest types of Missions and even place a "Landmark" on the map. Landmarks (unlike Towers) can be seen by everyone - the ultimate display of your skill and trophy of your contribution to the map of the world.
+
+Use your resources wisely and you will make it far! Good luck on your journey!
