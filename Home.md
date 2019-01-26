@@ -14,6 +14,7 @@ Once you level up your character enough, you are able to solve harder Missions. 
 Increase your Vision and Tower Range attributes to buff the radius of your character and your Towers.
 
 Once you gained enough Experience, try solving the hardest types of Missions and even place a **"Landmark"** on the map. Landmarks (unlike Towers) can be seen by everyone - the ultimate display of your skill and trophy of your contribution to the map of the world.
+
 ![A Landmark](https://kort-cept.sifs0003.infs.ch/static/img/landmark.10845a1.png)
 
 _A Landmark_
